@@ -1,0 +1,3 @@
+-- Placeholder migration to match remote version 20260323.
+-- The actual changes for this version were applied earlier directly on the remote database.
+-- This file keeps local and remote migration histories in sync.
